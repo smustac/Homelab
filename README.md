@@ -295,6 +295,18 @@ After connecting as the new user i tested the privlidges.
 
 Everything was properly protected.
 
+<h1> Hackbot scan </h1>
+
+I crated my own "Hackbot". Pretty much an AI agent (currently working as recon only) used for redteam tactics. 
+
+<img width="1170" height="31" alt="image" src="https://github.com/user-attachments/assets/a8357349-7276-4787-be65-891854c67dd7" />
+
+The full hackbot capabilities will be explained in a different repo.
+
+<img width="2531" height="648" alt="image" src="https://github.com/user-attachments/assets/207f78b4-04ac-48ea-9d32-dbf746429fe3" />
+
+These are the full server scan results of the using the "quick" and "standard" scan options.
+
 <h1> Transfer app design </h1>
 
 I decided the method for sending files was a bit long, having to remember the commands and type out file names.
